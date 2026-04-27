@@ -1,0 +1,59 @@
+name: Bug Report
+description: Report a bug or unexpected behavior
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Create window state with '...'
+        2. Call state.manage(win)
+        3. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: code
+    attributes:
+      label: Code Sample
+      render: typescript
+
+  - type: input
+    id: electron_version
+    attributes:
+      label: Electron Version
+      placeholder: e.g. 34.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: package_version
+    attributes:
+      label: Package Version
+      placeholder: e.g. 1.0.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options: [Windows, macOS, Linux]
+      multiple: true
+    validations:
+      required: true
+
+  - type: input
+    id: monitors
+    attributes:
+      label: Number of Monitors
+      placeholder: e.g. 2
